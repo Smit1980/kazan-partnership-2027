@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Предложение о сотрудничестве на 2027 год — ВШППМ КФУ</title>
+  <style>
+    :root {
+      --bg: #F3F6FA;
+      --paper: #FFFFFF;
+      --ink: #132232;
+      --muted: #4E5F70;
+      --line: #DAE3EC;
+      --navy: #0B3960;
+      --navy-mid: #1B4D73;
+      --navy-soft: #ECF3F9;
+      --orange: #F5820D;
+      --orange-dark: #D96B00;
+      --orange-soft: #FFF5EA;
+      --teal: #0F766E;
+      --teal-soft: #ECFDF5;
+      --shadow: 0 10px 32px rgba(11, 57, 96, 0.08);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.54;
+      font-size: 14.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Toolbar (not printed) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 34, 56, 0.96);
+      color: #FFFFFF;
+      padding: 10px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      backdrop-filter: blur(6px);
+    }
+
+    .toolbar-info {
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+
+    .toolbar-info strong {
+      color: #FFFFFF;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: transparent;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      border-color: var(--orange-dark);
+    }
+
+    /* Main Sheet */
+    .page {
+      max-width: 940px;
+      margin: 24px auto 48px;
+      background: var(--paper);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    /* Hero Header with Integrated Brand Logo */
+    .hero {
+      background: linear-gradient(135deg, #072845 0%, #0B3960 58%, #1B4D73 100%);
+      color: #FFFFFF;
+      padding: 28px 38px 26px;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #F5820D 0%, #FFA726 55%, #0F766E 100%);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .logo-card {
+      flex-shrink: 0;
+      background: #FFFFFF;
+      border-radius: 12px;
+      padding: 10px 13px 9px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 136px;
+    }
+
+    .logo-card svg,
+    .logo-card img {
+      display: block;
+      width: 110px;
+      height: auto;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(245, 130, 13, 0.2);
+      border: 1px solid rgba(245, 130, 13, 0.55);
+      color: #FFD8AE;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 11px;
+    }
+
+    .hero h1 {
+      font-size: 22.5px;
+      line-height: 1.24;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+      color: #FFFFFF;
+    }
+
+    .hero-sub {
+      font-size: 13.5px;
+      color: #D7E5F4;
+      line-height: 1.45;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 12.3px;
+    }
+
+    .hero-meta span {
+      display: block;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #A9C7E3;
+      margin-bottom: 3px;
+    }
+
+    .hero-meta strong {
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    /* Body Content */
+    .content {
+      padding: 30px 38px 36px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--navy-soft);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    h2 .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--orange);
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Greeting / Intro Letter Box */
+    .intro-box {
+      background: #F8FBFF;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--navy);
+      border-radius: 0 9px 9px 0;
+      padding: 16px 18px;
+    }
+
+    .intro-salutation {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .intro-note {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Numbered Proposal Menu Cards (1-5) */
+    .proposal-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-top: 12px;
+    }
+
+    .proposal-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 15px 18px;
+      background: #FFFFFF;
+      display: grid;
+      grid-template-columns: 46px 1fr;
+      gap: 15px;
+      align-items: start;
+    }
+
+    .proposal-card.security-card {
+      background: #F7FCFB;
+      border-color: #B7E4DF;
+    }
+
+    .prop-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .proposal-card.security-card .prop-num {
+      background: var(--teal);
+    }
+
+    .prop-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 12px;
+      margin-bottom: 7px;
+    }
+
+    .prop-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .prop-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--navy-soft);
+      color: var(--navy-mid);
+      white-space: nowrap;
+    }
+
+    .proposal-card.security-card .prop-badge {
+      background: #FFFFFF;
+      color: var(--teal);
+      border: 1px solid #A7DDD7;
+    }
+
+    .prop-points {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13.5px;
+    }
+
+    .prop-points li strong {
+      color: var(--navy);
+    }
+
+    .prop-ref {
+      display: inline-block;
+      margin-top: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--orange-dark);
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) td {
+      background: #FAFBFD;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 11px;
+      margin: 12px 0 14px;
+    }
+
+    .kpi-card {
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--navy);
+      border-radius: 8px;
+      padding: 11px 12px;
+      background: #FFFFFF;
+    }
+
+    .kpi-card.orange {
+      border-top-color: var(--orange);
+    }
+
+    .kpi-card.teal {
+      border-top-color: var(--teal);
+    }
+
+    .kpi-val {
+      font-size: 25px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .kpi-card.orange .kpi-val {
+      color: var(--orange-dark);
+    }
+
+    .kpi-card.teal .kpi-val {
+      color: var(--teal);
+    }
+
+    .kpi-lbl {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .kpi-sub {
+      font-size: 11.3px;
+      color: var(--muted);
+      line-height: 1.3;
+      margin-top: 2px;
+    }
+
+    /* Team Grid */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .team-item {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.8px;
+      background: #FAFBFD;
+    }
+
+    .team-item strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    /* Timeline */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 12px;
+    }
+
+    .step {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 11px 11px;
+      background: #FFFFFF;
+    }
+
+    .step.pause {
+      background: #F8FAFC;
+      border-style: dashed;
+      color: var(--muted);
+    }
+
+    .step.anchor {
+      background: var(--orange-soft);
+      border: 2px solid var(--orange);
+    }
+
+    .step.goal {
+      background: var(--teal-soft);
+      border: 1.5px solid var(--teal);
+    }
+
+    .step-date {
+      font-size: 10.8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .step.anchor .step-date {
+      color: var(--orange-dark);
+    }
+
+    .step.goal .step-date {
+      color: var(--teal);
+    }
+
+    .step-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .step-desc {
+      font-size: 11.3px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    /* Reference Appendix */
+    .appendix-divider {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 3px solid var(--navy);
+    }
+
+    .appendix-banner {
+      background: var(--navy-soft);
+      border-radius: 9px;
+      padding: 13px 16px;
+      margin-bottom: 18px;
+    }
+
+    .appendix-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--orange-dark);
+      margin-bottom: 3px;
+    }
+
+    .appendix-banner h2 {
+      border-bottom: none;
+      margin-bottom: 4px;
+      padding-bottom: 0;
+    }
+
+    .appendix-banner p {
+      font-size: 12.8px;
+      color: var(--muted);
+    }
+
+    .ref-block {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 15px 18px;
+      margin-bottom: 16px;
+      background: #FFFFFF;
+    }
+
+    .ref-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .ref-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--orange-soft);
+      color: var(--orange-dark);
+      margin-bottom: 6px;
+    }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+      margin: 12px 0;
+    }
+
+    .metric-pill {
+      background: #F8FBFF;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 8px 9px;
+      text-align: center;
+    }
+
+    .metric-pill strong {
+      display: block;
+      font-size: 16.5px;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .metric-pill span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 11px;
+      margin-top: 10px;
+    }
+
+    .mini-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 13px;
+      background: #FAFBFD;
+      font-size: 12.7px;
+    }
+
+    .mini-card h4 {
+      font-size: 13.5px;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    ul.std-list {
+      padding-left: 18px;
+      margin: 8px 0;
+      font-size: 13.5px;
+    }
+
+    ul.std-list li {
+      margin-bottom: 6px;
+    }
+
+    .note-muted {
+      font-size: 12px;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Footer */
+    .doc-footer {
+      background: #F8FAFC;
+      border-top: 1px solid var(--line);
+      padding: 16px 38px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .doc-footer strong {
+      color: var(--navy);
+    }
+
+    a {
+      color: var(--navy-mid);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      .hero, .content, .doc-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      .hero-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .hero-meta, .kpi-grid, .team-grid, .timeline, .metrics-strip, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .proposal-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+
+    /* Print / PDF A4 */
+    @page {
+      size: A4;
+      margin: 12mm 13mm;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        font-size: 11.3px;
+        line-height: 1.4;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .page {
+        margin: 0;
+        max-width: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+      .hero {
+        padding: 18px 22px 16px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .logo-card {
+        width: 112px;
+        padding: 7px 9px;
+      }
+      .logo-card svg,
+      .logo-card img {
+        width: 92px;
+      }
+      .hero h1 {
+        font-size: 17.5px;
+      }
+      .content {
+        padding: 16px 0 10px;
+      }
+      .doc-footer {
+        padding: 12px 0 0;
+        background: #FFFFFF;
+      }
+      .proposal-card, .kpi-card, .team-item, .step, .ref-block, .mini-card, .metric-pill, .intro-box, .appendix-banner, tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      h2, h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .appendix-divider {
+        break-before: page;
+        page-break-before: always;
+        margin-top: 0;
+        padding-top: 6px;
+      }
+      .timeline {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar no-print">
+    <div class="toolbar-info">
+      <strong>Предложение для ВШППМ КФУ</strong> · Фирменная версия с логотипом (готова к сохранению в HTML и PDF A4)
+    </div>
+    <div class="toolbar-actions">
+      <button type="button" class="btn" onclick="downloadSelfHtml()">Скачать .html</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Сохранить в PDF / Печать</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <!-- Шапка с фирменным логотипом Клуба «ИИ в образованИИ» -->
+    <header class="hero">
+      <div class="hero-top">
+        <div class="logo-card" title="Клуб «ИИ в образованИИ»">
+          <svg viewBox="0 0 220 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Логотип Клуб ИИ в образованИИ">
+            <defs>
+              <linearGradient id="capTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1C5A8C"/>
+                <stop offset="55%" stop-color="#0C3B63"/>
+                <stop offset="100%" stop-color="#072642"/>
+              </linearGradient>
+              <linearGradient id="capCrownGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0A3357"/>
+                <stop offset="50%" stop-color="#226296"/>
+                <stop offset="100%" stop-color="#0A3357"/>
+              </linearGradient>
+              <linearGradient id="bulbGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+                <stop offset="0%" stop-color="#114672"/>
+                <stop offset="55%" stop-color="#09355C"/>
+                <stop offset="100%" stop-color="#052440"/>
+              </linearGradient>
+              <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF9E1B"/>
+                <stop offset="50%" stop-color="#F5820D"/>
+                <stop offset="100%" stop-color="#E66C00"/>
+              </linearGradient>
+              <filter id="softDrop" x="-15%" y="-10%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#07223B" flood-opacity="0.18"/>
+              </filter>
+            </defs>
+
+            <text x="110" y="32" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="30" font-weight="800" fill="#F5820D" letter-spacing="1.2">КЛУБ</text>
+
+            <g filter="url(#softDrop)">
+              <path d="M67,82 L67,108 Q88,97 110,108 Q132,97 153,108 L153,82 L110,98 Z" fill="url(#capCrownGrad)"/>
+              <polygon points="110,44 185,73 110,99 35,73" fill="url(#capTopGrad)"/>
+              <polygon points="110,44 185,73 110,77" fill="#FFFFFF" opacity="0.08"/>
+            </g>
+
+            <g filter="url(#softDrop)">
+              <path d="M110,106 C133,96 165,112 165,142 C165,163 147,175 141,193 C139,198 135,201 128,201 L92,201 C85,201 81,198 79,193 C73,175 55,163 55,142 C55,112 87,96 110,106 Z" fill="url(#bulbGrad)" stroke="#FFFFFF" stroke-width="2.6"/>
+
+              <path d="M110,122 C104,116 93,118 90,125 C82,125 76,132 78,140 C73,144 74,154 81,158 C80,166 88,172 96,170 C100,174 107,174 110,171 C113,174 120,174 124,170 C132,172 140,166 139,158 C146,154 147,144 142,140 C144,132 138,125 130,125 C127,118 116,116 110,122 Z" fill="#FFFFFF" stroke="#09355C" stroke-width="2.2"/>
+              <path d="M110,123 L110,138" stroke="#09355C" stroke-width="2.8" stroke-linecap="round"/>
+              <path d="M98,127 C96,133 102,135 104,132" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M122,127 C124,133 118,135 116,132" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M84,138 C89,138 91,143 87,147" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M136,138 C131,138 129,143 133,147" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M83,155 C87,154 90,157 88,161" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M137,155 C133,154 130,157 132,161" fill="none" stroke="#09355C" stroke-width="2.4" stroke-linecap="round"/>
+              <text x="110" y="165" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="27" font-weight="900" fill="#09355C" letter-spacing="-0.5">AI</text>
+            </g>
+
+            <g>
+              <circle cx="154" cy="70" r="2.8" fill="#FF9E1B"/>
+              <path d="M154,70 L165,75 L165,112" fill="none" stroke="#F5820D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="161.2" y="110" width="7.6" height="9" rx="3.5" fill="#FF9E1B"/>
+              <path d="M162.5,119 L157,166 M164.2,119 L161.5,169 M165.8,119 L166.5,169 M167.5,119 L172,167 M169,119 L176.5,163" stroke="#F5820D" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <g>
+              <rect x="87" y="205" width="46" height="5.5" rx="2.75" fill="url(#orangeGrad)"/>
+              <rect x="87" y="213" width="46" height="5.5" rx="2.75" fill="url(#orangeGrad)"/>
+              <rect x="87" y="221" width="46" height="5.5" rx="2.75" fill="url(#orangeGrad)"/>
+              <rect x="91" y="229" width="38" height="5.5" rx="2.75" fill="url(#orangeGrad)"/>
+              <path d="M98,237 L122,237 Q110,247 98,237 Z" fill="#F26A00"/>
+            </g>
+
+            <text x="110" y="269" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21.5" font-weight="800" fill="#1B4D73" letter-spacing="-0.2">ИИ в образованИИ</text>
+          </svg>
+        </div>
+
+        <div class="hero-text">
+          <div class="hero-eyebrow">Предложение о сотрудничестве · 2027</div>
+          <h1>Программы ДПО, корпоративные ИИ-проекты, 3D-тренажеры, ИИ-лаборатория и решения в закрытом контуре для ВШППМ КФУ</h1>
+          <div class="hero-sub">
+            Структурированный перечень из 5 направлений сотрудничества для выбора оптимального формата старта в I квартале 2027 года — в контуре ФЗ-152 и без дополнительной нагрузки на команду Школы.
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-meta">
+        <div>
+          <span>Адресат</span>
+          <strong>Дирекция ВШППМ КФУ (Бикбаев И. Р., Мингалиева Л. Э.)</strong>
+        </div>
+        <div>
+          <span>Инициатор</span>
+          <strong>Агентство Новых Перспектив · Клуб «ИИ в образованИИ» · ООО «Цифровая Защита»</strong>
+        </div>
+        <div>
+          <span>Следующий шаг</span>
+          <strong>Рабочая встреча: 12–15 января 2027 · Пилот: I кв. 2027</strong>
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- Обращение и контекст -->
+      <section>
+        <div class="intro-box">
+          <div class="intro-salutation">Уважаемый Ильназ Равилевич! Уважаемые коллеги!</div>
+          <p>
+            В 2026–2027 годах применение ИИ в образовании переходит в нормативно регулируемую практику: действуют Методические рекомендации Минпросвещения РФ, в школах Татарстана апробируется курс «Искусственный интеллект и информационная безопасность», а в республике заявлен практический ориентир экономии до 30% времени педагогов на рутине.
+          </p>
+          <p>
+            Мы высоко ценим сильную академическую и техническую базу КФУ (ИТИС, ИВМиИТ) и будем рады выступить надежным внешним практическим партнером ВШППМ КФУ. <strong>Ниже представлены пять конкретных направлений сотрудничества</strong> — вы можете выбрать одно или несколько наиболее актуальных для Школы.
+          </p>
+          <p class="intro-note">
+            * Финансовые условия намеренно не фиксируются на данном этапе: они согласуются после выбора приоритетных направлений и типовой договорной схемы КФУ.
+          </p>
+        </div>
+      </section>
+
+      <!-- ГЛАВНЫЙ БЛОК: ЧЕТКОЕ МЕНЮ ПРЕДЛОЖЕНИЙ (1-5) -->
+      <section>
+        <h2><span class="dot"></span>1. Наши предложения к сотрудничеству (выберите 1–2 направления для старта)</h2>
+
+        <div class="proposal-list">
+          <!-- Предложение 1 -->
+          <div class="proposal-card">
+            <div class="prop-num">01</div>
+            <div>
+              <div class="prop-header">
+                <div class="prop-title">Организация совместных программ ДПО и прикладных ИИ-модулей для педагогов и методистов</div>
+                <span class="prop-badge">ДПО / ЦНППМПР · 16 или 36 ак. ч.</span>
+              </div>
+              <ul class="prop-points">
+                <li><strong>Что делаем:</strong> встраиваем готовый прикладной ИИ-модуль в действующие или новые программы ДПО КФУ с полным методическим пакетом, библиотекой 100+ профильных промптов и методикой «Конструктор промптов».</li>
+                <li><strong>Польза для ВШППМ:</strong> усиление практики ДПО готовыми сценариями «с завтрашнего утра» без конкуренции с ИТИС/ИВМиИТ и без дополнительной нагрузки на методистов Школы.</li>
+                <li><strong>Результат:</strong> сокращение рутинной работы педагогов от 30% при обязательной проверке человеком и защита слушателями собственных ИИ-помощников (апробировано на 250 педагогах СПО РТ).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Предложение 2 -->
+          <div class="proposal-card">
+            <div class="prop-num">02</div>
+            <div>
+              <div class="prop-header">
+                <div class="prop-title">Адаптация коммерческих программ ДПО под ИИ и совместные проекты автоматизации для бизнеса</div>
+                <span class="prop-badge">Центр корп. обучения · Внебюджет / B2B</span>
+              </div>
+              <ul class="prop-points">
+                <li><strong>Что делаем:</strong> адаптируем действующие коммерческие программы ДПО в парадигме ИИ (по модели наших 7 программ закрытого контура для «Алмаз-Антей») и совместно реализуем прикладные проекты обучения и автоматизации для предприятий Татарстана.</li>
+                <li><strong>Польза для ВШППМ:</strong> быстрое обновление внебюджетной линейки под реальный спрос промышленного сектора РТ с обеспечением ИБ через нашу ИТ-компанию ООО «Цифровая Защита».</li>
+                <li><strong>Результат:</strong> востребованные коммерческие программы под брендом КФУ, регламенты безопасного ИИ и измеримый экономический эффект для предприятий-заказчиков.</li>
+              </ul>
+              <span class="prop-ref">→ Пример реализованного кейса (нефтегазовая отрасль, потенциал до 21 млн ₽/год) — в Приложении, раздел А</span>
+            </div>
+          </div>
+
+          <!-- Предложение 3 -->
+          <div class="proposal-card">
+            <div class="prop-num">03</div>
+            <div>
+              <div class="prop-header">
+                <div class="prop-title">Создание интерактивных HTML- и 3D-тренажеров (симуляторов) для обучения специалистов и студентов</div>
+                <span class="prop-badge">Промышленность · СПО · Наука</span>
+              </div>
+              <ul class="prop-points">
+                <li><strong>Что делаем:</strong> разрабатываем с помощью генеративного ИИ интерактивные 3D-симуляторы и веб-тренажеры оборудования, производственных и ИТ-процессов, анализа дефектов и управления качеством (PDCA, DMAIC, FMEA, SLA).</li>
+                <li><strong>Польза для ВШППМ:</strong> уникальное предложение для корпоративных заказчиков и программ СПО, а также развитие совместной научно-методической повестки.</li>
+                <li><strong>Результат:</strong> готовые цифровые тренажеры под профиль заказчика, методика разработки, апробация в учебном процессе и совместные научные публикации.</li>
+              </ul>
+              <span class="prop-ref">→ Примеры концепций HTML- и 3D-тренажеров — в Приложении, раздел Б</span>
+            </div>
+          </div>
+
+          <!-- Предложение 4 -->
+          <div class="proposal-card">
+            <div class="prop-num">04</div>
+            <div>
+              <div class="prop-header">
+                <div class="prop-title">Создание ИИ-лаборатории / ИИ-акселератора для преподавателей и студентов (включая Startup Lab AI)</div>
+                <span class="prop-badge">Проектный трек · Клубное сопровождение</span>
+              </div>
+              <ul class="prop-points">
+                <li><strong>Что делаем:</strong> запускаем совместную практическую ИИ-лабораторию или акселератор (включая виртуальную лабораторию технологического предпринимательства Startup Lab AI), проводим хакатоны и подключаем выпускников программ ВШППМ к еженедельным разборам задач в Клубе «ИИ в образованИИ».</li>
+                <li><strong>Польза для ВШППМ:</strong> переход от разовых курсов к постоянной практике внедрения, высокая лояльность слушателей и проектная активность без нагрузки на преподавателей Школы.</li>
+                <li><strong>Результат:</strong> работающая проектная площадка, прикладные прототипы и методические разработки участников.</li>
+              </ul>
+              <span class="prop-ref">→ Подтверждение нашей академической и хакатонной практики — в Приложении, раздел В</span>
+            </div>
+          </div>
+
+          <!-- Предложение 5 -->
+          <div class="proposal-card security-card">
+            <div class="prop-num">05</div>
+            <div>
+              <div class="prop-header">
+                <div class="prop-title">Внедрение защищенных ИИ-ассистентов и локальных баз знаний в закрытом контуре для подразделений ВШППМ и образовательных организаций</div>
+                <span class="prop-badge">Закрытый контур · ООО «Цифровая Защита»</span>
+              </div>
+              <ul class="prop-points">
+                <li><strong>Что делаем:</strong> проводим аудит типовых операций и разворачиваем изолированные базы знаний и специализированных ИИ-ассистентов без передачи данных в публичные облака — для поиска по внутренним регламентам, анализа и сравнения договоров, проверки расхождений, подготовки сводок, локальной транскрибации совещаний и работы с расписанием.</li>
+                <li><strong>Польза для ВШППМ:</strong> полное соответствие требованиям ФЗ-152 и информационной безопасности корпоративных ресурсов КФУ при реальном снятии бумажной и административной нагрузки с сотрудников и руководства.</li>
+                <li><strong>Результат:</strong> действующий защищенный контур ИИ-ассистентов со снижением трудозатрат на рутинных операциях не менее чем на 30% при контроле специалиста и тиражируемая модель для образовательных организаций Татарстана.</li>
+              </ul>
+              <span class="prop-ref">→ Подробнее о технологическом контуре ООО «Цифровая Защита» — в Приложении, раздел В</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Сводная таблица-меню -->
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 6%;">№</th>
+              <th style="width: 39%;">Направление сотрудничества</th>
+              <th style="width: 33%;">Целевая аудитория / блок КФУ</th>
+              <th style="width: 22%;">Оптимальный старт</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01</strong></td>
+              <td>Совместные курсы ДПО и прикладные ИИ-модули (16 / 36 ч.)</td>
+              <td>Педагоги, СПО, методисты (ДПО / ЦНППМПР)</td>
+              <td>Февраль — март 2027 г.</td>
+            </tr>
+            <tr>
+              <td><strong>02</strong></td>
+              <td>Адаптация коммерческих ДПО под ИИ и B2B-проекты</td>
+              <td>Предприятия, ведомства (Центр корп. обучения)</td>
+              <td>I–II квартал 2027 г.</td>
+            </tr>
+            <tr>
+              <td><strong>03</strong></td>
+              <td>Интерактивные HTML- и 3D-тренажеры (симуляторы)</td>
+              <td>Специалисты предприятий, СПО, кафедры КФУ</td>
+              <td>I–II квартал 2027 г.</td>
+            </tr>
+            <tr>
+              <td><strong>04</strong></td>
+              <td>ИИ-лаборатория / акселератор и Startup Lab AI</td>
+              <td>Преподаватели, студенты, выпускники программ</td>
+              <td>I–II квартал 2027 г.</td>
+            </tr>
+            <tr>
+              <td><strong>05</strong></td>
+              <td>Защищенные ИИ-ассистенты и локальные базы знаний</td>
+              <td>Подразделения ВШППМ, образовательные организации РТ</td>
+              <td>Февраль — март 2027 г.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 2. Гарантии безопасности -->
+      <section>
+        <h2><span class="dot"></span>2. Гарантии правовой, информационной и организационной безопасности</h2>
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 30%;">Требование / контур риска КФУ</th>
+              <th>Как это закрыто в наших программах и регламентах</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Информационная безопасность и ФЗ-152</strong></td>
+              <td>Работа строго на доступных в РФ отечественных или локальных инструментах; обязательный регламент обезличивания и запрет передачи ПДн и закрытых документов во внешние облачные сервисы. Технологический контур ведет <strong>ООО «Цифровая Защита»</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Рекомендации Минпросвещения РФ</strong></td>
+              <td>Три базовых принципа во всех модулях: обязательная проверка результата человеком, защита информации и сохранение ведущей роли преподавателя.</td>
+            </tr>
+            <tr>
+              <td><strong>Снижение нагрузки на сотрудников</strong></td>
+              <td>Ориентир сокращения рутинной методической и бумажной работы не менее чем на 30% при экспертном контроле профильного специалиста.</td>
+            </tr>
+            <tr>
+              <td><strong>Минимум нагрузки на ВШППМ</strong></td>
+              <td>Готовые программы, библиотека 100+ промптов и «Конструктор промптов»; адаптация под типовую договорную форму КФУ (ГПХ, оказание услуг, сетевое или партнерское соглашение).</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 3. Подтвержденная экспертиза и команда -->
+      <section>
+        <h2><span class="dot"></span>3. Наша экспертиза и ключевая команда (итоги 2026 года)</h2>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">500+</div>
+            <div class="kpi-lbl">Обучено в 2026 г.</div>
+            <div class="kpi-sub">педагогов, сотрудников ведомств и предприятий</div>
+          </div>
+          <div class="kpi-card orange">
+            <div class="kpi-val">250</div>
+            <div class="kpi-lbl">Опыт в Татарстане</div>
+            <div class="kpi-sub">педагогов и методистов СПО (36 ч., 100% защита)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">79</div>
+            <div class="kpi-lbl">Хакатон «Агент перемен»</div>
+            <div class="kpi-sub">ведомственных команд РТ в сопровождении</div>
+          </div>
+          <div class="kpi-card teal">
+            <div class="kpi-val">7</div>
+            <div class="kpi-lbl">Закрытый контур ОПК</div>
+            <div class="kpi-sub">программ × 36 ч. (~250 чел., «Алмаз-Антей»)</div>
+          </div>
+        </div>
+
+        <p>
+          На программе СПО в Татарстане команды за 2,5 часа создали рабочие прототипы (включая ИИ-помощника по расписанию). На хакатоне «Агент перемен» среди представленных участниками решений — агент анализа снимков БПЛА для Минлесхоза (экономия 20 млн руб. на закупке ПО) и агент мониторинга для возврата 300 субъектов МСП в реестр. В Клубе «ИИ в образованИИ» в 2026 г. разобрано 70+ рабочих задач преподавателей, а проект «Закрытый контур AI» амбассадора клуба Григория Лёвкина (ОмГУПС) победил в региональном этапе премии «МЫВМЕСТЕ» (автор также награжден конкурсом «Золотые имена высшей школы — 2026»).
+        </p>
+
+        <div class="team-grid">
+          <div class="team-item">
+            <strong>Денис Шандалин</strong>
+            25+ лет управления процессами и активами; учредитель Агентства Новых Перспектив и ООО «Цифровая Защита», соучредитель Клуба «ИИ в образованИИ»; <strong>член Экспертного совета ИМЭС</strong> (44.03.01 «Педагогическое образование», профиль «Информатика»).
+          </div>
+          <div class="team-item">
+            <strong>Максим Купричев</strong>
+            К.э.н., заместитель декана Факультета «Высшая школа управления и инноваций» МГУ; более 10 лет в вузовских и корпоративных программах обучения и ИИ-инструментах.
+          </div>
+          <div class="team-item">
+            <strong>Илья Чурилов</strong>
+            Более 15 лет опыта в структурах, связанных с Роскосмосом; эксперт по информационной безопасности, корпоративным ИИ-ассистентам и автоматизации.
+          </div>
+          <div class="team-item">
+            <strong>Елена Чепик</strong>
+            Преподаватель кафедры журналистики КИПУ имени Февзи Якубова; более 15 лет в педагогической методологии и разработке практических образовательных программ.
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Дорожная карта -->
+      <section>
+        <h2><span class="dot"></span>4. План действий на стыке 2026–2027 годов и рабочая встреча</h2>
+        <div class="timeline">
+          <div class="step">
+            <div class="step-date">25–30 дек. 2026</div>
+            <div class="step-title">Ознакомление в ВШППМ</div>
+            <div class="step-desc">Обсуждение перечня предложений с руководством без срочных решений до праздников.</div>
+          </div>
+          <div class="step pause">
+            <div class="step-date">31 дек. — 10 янв.</div>
+            <div class="step-title">Новогодние каникулы</div>
+            <div class="step-desc">Праздничная пауза (11 дней по производственному календарю РФ).</div>
+          </div>
+          <div class="step">
+            <div class="step-date">11 янв. 2027</div>
+            <div class="step-title">Первый рабочий день</div>
+            <div class="step-desc">Короткое подтверждение удобной даты и формата рабочей встречи.</div>
+          </div>
+          <div class="step anchor">
+            <div class="step-date">12–15 янв. 2027</div>
+            <div class="step-title">Рабочая встреча (25–30 мин.)</div>
+            <div class="step-desc">Выбор 1–2 пунктов из меню предложений, сверка требований ИБ/ФЗ-152 и договора (онлайн или Оренбургский тракт, 4а).</div>
+          </div>
+          <div class="step goal">
+            <div class="step-date">Фев. — март 2027</div>
+            <div class="step-title">Запуск пилота в I квартале</div>
+            <div class="step-desc">Старт выбранного пилотного направления (модуль ДПО, корпоративный трек или пилот ИИ-ассистентов).</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- СПРАВОЧНОЕ ПРИЛОЖЕНИЕ (ПРИМЕРЫ И ПОДТВЕРЖДЕНИЕ К ПУНКТАМ 1-5) -->
+      <div class="appendix-divider">
+        <div class="appendix-banner">
+          <div class="appendix-kicker">Справочное приложение · Примеры и подтверждение экспертизы</div>
+          <h2>Примеры реализованных кейсов и концепций к Предложениям 01–05</h2>
+          <p>Этот раздел содержит справочные иллюстрации нашей практики и детализацию форматов, на которые даны ссылки в основном списке предложений выше.</p>
+        </div>
+
+        <!-- Раздел А -->
+        <div class="ref-block">
+          <span class="ref-tag">Раздел А · Пример к Предложению 02 (Корпоративные B2B-проекты)</span>
+          <h3>Реализованный кейс в нефтегазовой отрасли: автоматизация исполнительной документации ПТО</h3>
+          <p>
+            <strong>Задача бизнеса:</strong> на трассах строительства трубопроводов мастера карандашом на бумажных листах фиксируют номера стыков, клейма сварщиков, пикетаж, даты сварки, радиографического контроля и изоляции, после чего фотографируют листы и отправляют в ПТО. Инженеры ежедневно вручную расшифровывают почерк и перебивают данные в Excel; ошибки задерживают закрытие объемов и оплату от заказчика.
+          </p>
+          <p>
+            <strong>Внедренное решение:</strong> без ломки привычной работы мастера на трассе создана система, которая распознает рукописные документы, сверяет данные со справочниками, выявляет логические ошибки, контролирует последовательность операций и ведет историю изменений. На выходе автоматически формируются трассировка, журнал сварки и третий раздел общего журнала работ — инженер проверяет результат и разбирает отклонения.
+          </p>
+          <div class="metrics-strip">
+            <div class="metric-pill">
+              <strong>3–5 мин.</strong>
+              <span>вместо 20–60 мин. (ср. 40 мин.) на 1 лист</span>
+            </div>
+            <div class="metric-pill">
+              <strong>~233 ч/мес.</strong>
+              <span>экономия на 1 потоке (~400 листов, ~350 тыс. ₽)</span>
+            </div>
+            <div class="metric-pill">
+              <strong>до 21 млн ₽</strong>
+              <span>расчетный потенциал в год на 5 трасс</span>
+            </div>
+            <div class="metric-pill">
+              <strong>~14 000 ч/год</strong>
+              <span>высвобожденного времени инженеров</span>
+            </div>
+          </div>
+          <p class="note-muted">
+            Указан расчетный потенциал (при полной стоимости часа инженера 1 500 руб., без учета снижения ошибок и ускорения оплаты), подлежащий подтверждению в эксплуатации. В 2027 г. запланировано масштабирование системы на складской учет, движение материалов, контроль остатков и сводную отчетность.
+          </p>
+        </div>
+
+        <!-- Раздел Б -->
+        <div class="ref-block">
+          <span class="ref-tag">Раздел Б · Примеры концепций к Предложениям 03 и 04 (Тренажеры и ИИ-лаборатория)</span>
+          <h3>Примеры интерактивных HTML/3D-симуляторов и виртуальной лаборатории Startup Lab AI</h3>
+          <ul class="std-list">
+            <li><strong>HTML-симуляторы управления качеством и бизнес-процессами:</strong> виртуальные предприятия для практической отработки методов PDCA, DMAIC, FMEA, риск-ориентированного управления и функционального моделирования процессов.</li>
+            <li><strong>3D-тренажеры производственных линий и оборудования:</strong> интерактивные модели технологических процессов (изменение режимов работы, выявление причин брака, подбор оптимальных параметров с применением PDCA/DMAIC/FMEA — адаптируются под профиль предприятий Татарстана и СПО).</li>
+            <li><strong>3D-симулятор систем машинного зрения и атлас дефектов:</strong> настройка освещения, камер, скорости конвейера и чувствительности детекции; трехмерная визуализация трещин, сколов, пористости и деформаций для обучения классификации и устранению дефектов.</li>
+            <li><strong>Симулятор управления качеством ИТ-сервисов:</strong> виртуальная ИТ-инфраструктура (серверы, сети, служба поддержки) для моделирования инцидентов и оценки соблюдения SLA.</li>
+            <li><strong>Startup Lab AI (к Предложению 04):</strong> виртуальная лаборатория технологического предпринимательства полного цикла — от поиска идеи и исследования рынка до инженерного проектирования, прототипа, бизнес-модели, организации производства, продвижения и привлечения инвестиций с применением ИИ на каждом этапе.</li>
+          </ul>
+        </div>
+
+        <!-- Раздел В -->
+        <div class="ref-block">
+          <span class="ref-tag">Раздел В · Подтверждение экспертизы к Предложениям 01, 04 и 05</span>
+          <h3>Академический статус, хакатонная практика и закрытый ИИ-контур</h3>
+          <div class="grid-3">
+            <div class="mini-card">
+              <h4>Экспертный совет ИМЭС (44.03.01)</h4>
+              <p>
+                Денис Шандалин вошел в Экспертный совет Института международных экономических связей (ИМЭС) по направлению <strong>44.03.01 «Педагогическое образование», профиль «Информатика»</strong> — соединяя педагогику, цифровые технологии и требования работодателей.
+              </p>
+            </div>
+            <div class="mini-card">
+              <h4>Федеральные хакатоны и «Роднуша»</h4>
+              <p>
+                Помимо 79 команд хакатона «Агент перемен» в РТ, команда участвует в хакатонах по генеративному ИИ — включая проект <strong>Российская семейная IP-вселенная «Роднуша»</strong> (автор — Михаил Иванов) в Московском кластере видеоигр и анимации при поддержке Центра «Архитектура будущего» (<a href="https://rodnusha-kalan.ru/" target="_blank" rel="noopener">rodnusha-kalan.ru</a>).
+              </p>
+            </div>
+            <div class="mini-card">
+              <h4>Контур ООО «Цифровая Защита»</h4>
+              <p>
+                Опыт 7 программ закрытого контура ОПК («Алмаз-Антей»), развертывания локальных баз знаний по регламентам, автономной транскрибации совещаний и ИИ-ассистентов сверки договоров и расписания без передачи ПДн в публичные облака.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="doc-footer">
+      <div>
+        <strong>Контактное лицо:</strong> Денис Шандалин · Агентство Новых Перспектив / Клуб «ИИ в образованИИ» / ООО «Цифровая Защита»
+      </div>
+      <div>
+        [Телефон] · [Telegram] · [Email / Сайт]
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function downloadSelfHtml() {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Predlozhenie_VSHPPM_KFU_2027.html';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+  </script>
+</body>
+</html>
